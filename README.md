@@ -39,7 +39,7 @@ B.Tech Computer Science & Design student at MET Institute of Technology. I'm fig
 
 ## 🌱 Currently
 
-- 🔍 Looking for remote AI/ML or content internships
+- 🔍 Looking for remote AI/ML or Data Analysis internships
 - ✍️ Writing about projects and [the messy process behind them](https://medium.com/@rupsha5002/i-built-a-gesture-controlled-mouse-as-a-cs-student-and-almost-gave-up-halfway-cccb42d461fd)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b6b,50:f7b733,100:4ecdc4&height=3" width="100%" alt="" />
