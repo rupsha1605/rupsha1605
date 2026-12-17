@@ -22,7 +22,7 @@ B.Tech Computer Science & Design student at MET Institute of Technology. I'm fig
 ## 🛠️ Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,opencv,php,mysql,git,github,vscode" alt="Python, OpenCV, PHP, MySQL, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=python,opencv,php,mysql,github,vscode" alt="Python, OpenCV, PHP, MySQL, GitHub, VS Code" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b6b,50:f7b733,100:4ecdc4&height=3" width="100%" alt="" />
