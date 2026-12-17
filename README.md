@@ -2,15 +2,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b6b,35:f7b733,65:4ecdc4,100:a855f7&height=220&animation=fadeIn&section=header&text=Rupsha%20Mondal&fontColor=ffffff&fontSize=50&fontAlignY=35" width="100%" alt="Rupsha Mondal" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF5FA2&center=true&vCenter=true&width=600&lines=CS+%26+Design+student;Python+%7C+Computer+Vision+%7C+NLP;Building+things+a+little+differently" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF5FA2&center=true&vCenter=true&width=600&lines=CS+%26+Design+student;Python+%7C+Data+Analysis+%7C+SQL+%7C+NLP;Building+things+a+little+differently" alt="Typing intro" />
 
-<img src="https://img.shields.io/badge/Computer_Vision-ff6b6b?style=for-the-badge" alt="Computer Vision" />
+<img src="https://img.shields.io/badge/Data_Analysis-ff6b6b?style=for-the-badge" alt="Data Analysis" />
+<img src="https://img.shields.io/badge/SQL-ff5fa2?style=for-the-badge" alt="SQL" />
 <img src="https://img.shields.io/badge/NLP-f7b733?style=for-the-badge" alt="NLP" />
 <img src="https://img.shields.io/badge/Python-4ecdc4?style=for-the-badge" alt="Python" />
 <img src="https://img.shields.io/badge/Always_Learning-a855f7?style=for-the-badge" alt="Always Learning" />
 <br/>
 <img src="https://komarev.com/ghpvc/?username=rupsha1605&color=ff5fa2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
-
 </div>
 
 ## 👋 Hi, I'm Rupsha
@@ -31,7 +31,7 @@ B.Tech Computer Science & Design student at MET Institute of Technology. I'm fig
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🖱️ **Gesture Controlled Mouse** | Control your cursor with hand gestures | MediaPipe, OpenCV |
+| 🖱️ [**Gesture Controlled Mouse**](https://github.com/rupsha1605/Gesture_Controlled_Mouse) | Control your cursor with hand gestures | MediaPipe, OpenCV |
 | 🎙️ [**Nova Desktop Assistant**](https://github.com/rupsha1605/Desktop_Assistant_Nova) | Offline, voice-controlled assistant | Vosk, PyAudio |
 | 📚 **Library Management System** | Web-based library manager | PHP, SQL |
 
