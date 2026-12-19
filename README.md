@@ -31,6 +31,7 @@ B.Tech Computer Science & Design student at MET Institute of Technology. I'm fig
 
 | Project | What it does | Stack |
 |---|---|---|
+| 🐞 [**Triage: Bug Tracker & Website Scanner**](https://github.com/rupsha1605/YOUR-REPO-NAME) | Ranks bugs with an explainable priority score, flags duplicate reports, and scans websites you own for possible defects | Flask, MySQL, Playwright, scikit-learn |
 | 🖱️ [**Gesture Controlled Mouse**](https://github.com/rupsha1605/Gesture_Controlled_Mouse) | Control your cursor with hand gestures | MediaPipe, OpenCV |
 | 🎙️ [**Nova Desktop Assistant**](https://github.com/rupsha1605/Desktop_Assistant_Nova) | Offline, voice-controlled assistant | Vosk, PyAudio |
 | 📚 **Library Management System** | Web-based library manager | PHP, SQL |
